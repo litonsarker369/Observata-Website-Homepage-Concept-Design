@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Observata — Operate Critical Services with Confidence</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="nav container">
+            <a href="#" class="nav-logo">
+                <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="20" cy="20" r="18" stroke="#113868" stroke-width="2"/>
+                    <circle cx="20" cy="20" r="8" fill="url(#logoGradient)"/>
+                    <circle cx="12" cy="14" r="3" fill="#0598ce"/>
+                    <circle cx="28" cy="14" r="3" fill="#0598ce"/>
+                    <circle cx="20" cy="30" r="3" fill="#0598ce"/>
+                    <line x1="12" y1="14" x2="20" y2="20" stroke="#0598ce" stroke-width="1.5"/>
+                    <line x1="28" y1="14" x2="20" y2="20" stroke="#0598ce" stroke-width="1.5"/>
+                    <line x1="20" y1="30" x2="20" y2="20" stroke="#0598ce" stroke-width="1.5"/>
+                    <defs>
+                        <linearGradient id="logoGradient" x1="12" y1="12" x2="28" y2="28">
+                            <stop stop-color="#0598ce"/>
+                            <stop offset="1" stop-color="#0ad4b8"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span>Observata</span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#resources">Resources</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <button class="lang-selector">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"/>
+                        <line x1="2" y1="12" x2="22" y2="12"/>
+                        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                    </svg>
+                    <span>EN</span>
+                </button>
+                <a href="#contact" class="btn btn-primary">Get Started</a>
+            </div>
+            
+            <button class="mobile-menu-btn" aria-label="Open menu">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#113868" stroke-width="2">
+                    <line x1="3" y1="6" x2="21" y2="6"/>
+                    <line x1="3" y1="12" x2="21" y2="12"/>
+                    <line x1="3" y1="18" x2="21" y2="18"/>
+                </svg>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav-overlay" id="mobileOverlay"></div>
+    <div class="mobile-nav" id="mobileNav">
+        <div class="mobile-nav-header">
+            <a href="#" class="nav-logo">
+                <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="20" cy="20" r="18" stroke="#113868" stroke-width="2"/>
+                    <circle cx="20" cy="20" r="8" fill="url(#logoGradientMobile)"/>
+                    <circle cx="12" cy="14" r="3" fill="#0598ce"/>
+                    <circle cx="28" cy="14" r="3" fill="#0598ce"/>
+                    <circle cx="20" cy="30" r="3" fill="#0598ce"/>
+                    <line x1="12" y1="14" x2="20" y2="20" stroke="#0598ce" stroke-width="1.5"/>
+                    <line x1="28" y1="14" x2="20" y2="20" stroke="#0598ce" stroke-width="1.5"/>
+                    <line x1="20" y1="30" x2="20" y2="20" stroke="#0598ce" stroke-width="1.5"/>
+                    <defs>
+                        <linearGradient id="logoGradientMobile" x1="12" y1="12" x2="28" y2="28">
+                            <stop stop-color="#0598ce"/>
+                            <stop offset="1" stop-color="#0ad4b8"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span>Observata</span>
+            </a>
+            <button class="mobile-nav-close" aria-label="Close menu">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#113868" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"/>
+                    <line x1="6" y1="6" x2="18" y2="18"/>
+                </svg>
+            </button>
+        </div>
+        <ul class="mobile-nav-links">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#resources">Resources</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="mobile-nav-footer">
+            <button class="lang-selector">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"/>
+                    <line x1="2" y1="12" x2="22" y2="12"/>
+                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                </svg>
+                <span>English</span>
+            </button>
+            <a href="#contact" class="btn btn-primary" style="width: 100%; justify-content: center;">Get Started</a>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-bg">
+                <div class="hero-layer hero-layer-1"></div>
+                <div class="hero-layer hero-layer-2"></div>
+                <div class="hero-layer hero-layer-3"></div>
+            </div>
+            
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                            <path d="M2 17l10 5 10-5"/>
+                            <path d="M2 12l10 5 10-5"/>
+                        </svg>
+                        Enterprise Platform Operations
+                    </div>
+                    <h1>Operate critical services with <span>confidence.</span></h1>
+                    <p>We run observability, security, and search services with continuous responsibility — so your systems stay reliable, visible, and ready.</p>
+                    <div class="hero-ctas">
+                        <a href="#contact" class="btn btn-primary">
+                            Start with clarity
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12"/>
+                                <polyline points="12 5 19 12 12 19"/>
+                            </svg>
+                        </a>
+                        <a href="#about" class="btn btn-secondary">
+                            Explore our approach
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="hero-visual">
+                    <div class="connection-canvas">
+                        <canvas id="connectionCanvas"></canvas>
+                    </div>
+                    <div class="hero-card hero-card-1">
+                        <div class="hero-card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                            </svg>
+                        </div>
+                        <div class="hero-card-content">
+                            <span class="hero-card-title">System Uptime</span>
+                            <span class="hero-card-value">99.99%</span>
+                            <span class="hero-card-label">Last 12 months</span>
+                        </div>
+                    </div>
+                    <div class="hero-card hero-card-2">
+                        <div class="hero-card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <polyline points="12 6 12 12 16 14"/>
+                            </svg>
+                        </div>
+                        <div class="hero-card-content">
+                            <span class="hero-card-title">Avg Response</span>
+                            <span class="hero-card-value">45ms</span>
+                            <span class="hero-card-label">Real-time monitoring</span>
+                        </div>
+                    </div>
+                    <div class="hero-card hero-card-3">
+                        <div class="hero-card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                            </svg>
+                        </div>
+                        <div class="hero-card-content">
+                            <span class="hero-card-title">Threats Blocked</span>
+                            <span class="hero-card-value">12.4K</span>
+                            <span class="hero-card-label">This month</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trusted By Section -->
+        <section class="trusted">
+            <div class="container">
+                <div class="trusted-header">
+                    <p class="section-label">Trusted by Industry Leaders</p>
+                    <h2 class="section-title">Enterprises rely on Observata</h2>
+                    <p class="section-subtitle">We partner with organizations where system reliability is business-critical.</p>
+                </div>
+                <div class="trusted-logos">
+                    <div class="trusted-logo">
+                        <svg viewBox="0 0 40 40" fill="none">
+                            <rect x="5" y="5" width="30" height="30" rx="6" fill="#113868"/>
+                            <text x="20" y="25" text-anchor="middle" fill="white" font-size="12" font-weight="bold">TEC</text>
+                        </svg>
+                        <span>TechCorp</span>
+                    </div>
+                    <div class="trusted-logo">
+                        <svg viewBox="0 0 40 40" fill="none">
+                            <rect x="5" y="5" width="30" height="30" rx="6" fill="#0598ce"/>
+                            <text x="20" y="25" text-anchor="middle" fill="white" font-size="12" font-weight="bold">FIN</text>
+                        </svg>
+                        <span>FinanceHub</span>
+                    </div>
+                    <div class="trusted-logo">
+                        <svg viewBox="0 0 40 40" fill="none">
+                            <rect x="5" y="5" width="30" height="30" rx="6" fill="#0ad4b8"/>
+                            <text x="20" y="25" text-anchor="middle" fill="white" font-size="12" font-weight="bold">MED</text>
+                        </svg>
+                        <span>MedSecure</span>
+                    </div>
+                    <div class="trusted-logo">
+                        <svg viewBox="0 0 40 40" fill="none">
+                            <rect x="5" y="5" width="30" height="30" rx="6" fill="#113868"/>
+                            <text x="20" y="25" text-anchor="middle" fill="white" font-size="12" font-weight="bold">LOG</text>
+                        </svg>
+                        <span>LogiFlow</span>
+                    </div>
+                    <div class="trusted-logo">
+                        <svg viewBox="0 0 40 40" fill="none">
+                            <rect x="5" y="5" width="30" height="30" rx="6" fill="#0598ce"/>
+                            <text x="20" y="25" text-anchor="middle" fill="white" font-size="12" font-weight="bold">RET</text>
+                        </svg>
+                        <span>RetailMax</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Outcomes Section -->
+        <section class="outcomes" id="outcomes">
+            <div class="container">
+                <div class="section-header animate-on-scroll">
+                    <p class="section-label">Measurable Results</p>
+                    <h2 class="section-title">Outcomes we produce</h2>
+                    <p class="section-subtitle">Real business impact through operational excellence and continuous responsibility.</p>
+                </div>
+                <div class="outcomes-grid">
+                    <div class="outcome-card animate-on-scroll">
+                        <div class="outcome-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="12" y1="1" x2="12" y2="23"/>
+                                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                            </svg>
+                        </div>
+                        <div class="outcome-value">40%</div>
+                        <div class="outcome-metric">Cost Reduction</div>
+                        <h3 class="outcome-title">Reduced Operational Cost</h3>
+                        <p class="outcome-desc">Streamlined platform management that eliminates waste and optimizes resource allocation across your infrastructure.</p>
+                    </div>
+                    <div class="outcome-card animate-on-scroll">
+                        <div class="outcome-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                                <polyline points="9 12 11 14 15 10"/>
+                            </svg>
+                        </div>
+                        <div class="outcome-value">85%</div>
+                        <div class="outcome-metric">Risk Mitigation</div>
+                        <h3 class="outcome-title">Reduced Security Risk</h3>
+                        <p class="outcome-desc">Proactive threat detection and response that minimizes exposure and strengthens your security posture.</p>
+                    </div>
+                    <div class="outcome-card animate-on-scroll">
+                        <div class="outcome-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <polyline points="12 6 12 12 16 14"/>
+                            </svg>
+                        </div>
+                        <div class="outcome-value">90%</div>
+                        <div class="outcome-metric">Faster Resolution</div>
+                        <h3 class="outcome-title">Incident Response Time</h3>
+                        <p class="outcome-desc">Rapid identification and resolution of issues before they impact your business operations.</p>
+                    </div>
+                    <div class="outcome-card animate-on-scroll">
+                        <div class="outcome-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                            </svg>
+                        </div>
+                        <div class="outcome-value">100%</div>
+                        <div class="outcome-metric">Visibility</div>
+                        <h3 class="outcome-title">Complete System Visibility</h3>
+                        <p class="outcome-desc">Real-time insights across your entire platform ecosystem, eliminating blind spots and guesswork.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Problems Section -->
+        <section class="problems" id="problems">
+            <div class="problems-bg"></div>
+            <div class="container">
+                <div class="problems-grid">
+                    <div class="problems-text animate-on-scroll">
+                        <p class="section-label">The Challenge</p>
+                        <h2 class="section-title">Problems we solve</h2>
+                        <p class="section-subtitle">Enterprise platforms face mounting complexity. We help you regain control.</p>
+                        <ul class="problem-list">
+                            <li class="problem-item">
+                                <div class="problem-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <rect x="3" y="3" width="7" height="7"/>
+                                        <rect x="14" y="3" width="7" height="7"/>
+                                        <rect x="14" y="14" width="7" height="7"/>
+                                        <rect x="3" y="14" width="7" height="7"/>
+                                    </svg>
+                                </div>
+                                <div class="problem-content">
+                                    <h4>Fragmented Tools</h4>
+                                    <p>Multiple disconnected systems creating silos and inconsistent data across your operations.</p>
+                                </div>
+                            </li>
+                            <li class="problem-item">
+                                <div class="problem-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                                    </svg>
+                                </div>
+                                <div class="problem-content">
+                                    <h4>Lack of Visibility</h4>
+                                    <p>Critical blind spots preventing you from understanding true system health and performance.</p>
+                                </div>
+                            </li>
+                            <li class="problem-item">
+                                <div class="problem-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>
+                                        <line x1="12" y1="9" x2="12" y2="13"/>
+                                        <line x1="12" y1="17" x2="12.01" y2="17"/>
+                                    </svg>
+                                </div>
+                                <div class="problem-content">
+                                    <h4>Platform Instability</h4>
+                                    <p>Unpredictable performance and reliability issues threatening business continuity.</p>
+                                </div>
+                            </li>
+                            <li class="problem-item">
+                                <div class="problem-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10"/>
+                                        <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/>
+                                        <line x1="12" y1="17" x2="12.01" y2="17"/>
+                                    </svg>
+                                </div>
+                                <div class="problem-content">
+                                    <h4>Weak Accountability</h4>
+                                    <p>No clear ownership for platform health and performance outcomes.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="problems-visual animate-on-scroll">
+                        <div class="problem-card-float problem-card-float-1">
+                            <span class="problem-card-title">System Complexity</span>
+                            <div class="problem-chart">
+                                <div class="problem-bar" style="--height: 30%"></div>
+                                <div class="problem-bar" style="--height: 45%"></div>
+                                <div class="problem-bar" style="--height: 60%"></div>
+                                <div class="problem-bar" style="--height: 75%"></div>
+                                <div class="problem-bar" style="--height: 90%"></div>
+                                <div class="problem-bar" style="--height: 85%"></div>
+                                <div class="problem-bar" style="--height: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="problem-card-float problem-card-float-2">
+                            <span class="problem-card-title">Alert Volume</span>
+                            <div class="problem-chart">
+                                <div class="problem-bar" style="--height: 80%"></div>
+                                <div class="problem-bar" style="--height: 70%"></div>
+                                <div class="problem-bar" style="--height: 60%"></div>
+                                <div class="problem-bar" style="--height: 40%"></div>
+                                <div class="problem-bar" style="--height: 30%"></div>
+                            </div>
+                        </div>
+                        <div class="problem-card-float problem-card-float-3">
+                            <span class="problem-card-title">Response Time</span>
+                            <div class="problem-chart">
+                                <div class="problem-bar" style="--height: 95%"></div>
+                                <div class="problem-bar" style="--height: 70%"></div>
+                                <div class="problem-bar" style="--height: 45%"></div>
+                                <div class="problem-bar" style="--height: 35%"></div>
+                                <div class="problem-bar" style="--height: 25%"></div>
+                                <div class="problem-bar" style="--height: 20%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services" id="services">
+            <div class="container">
+                <div class="section-header animate-on-scroll">
+                    <p class="section-label">Our Capabilities</p>
+                    <h2 class="section-title">Service domains</h2>
+                    <p class="section-subtitle">Three integrated domains working together to keep your systems running at their best.</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card animate-on-scroll">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Observability</h3>
+                        <p class="service-desc">Full-stack visibility into your infrastructure, applications, and business services. Know what's happening before it becomes a problem.</p>
+                        <ul class="service-features">
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                Infrastructure monitoring
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                Application performance
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                Log management
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                Custom dashboards
+                            </li>
+                        </ul>
+                        <a href="#" class="service-link">
+                            Learn more
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12"/>
+                                <polyline points="12 5 19 12 12 19"/>
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="service-card animate-on-scroll">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Cybersecurity</h3>
+                        <p class="service-desc">Enterprise-grade protection powered by CrowdStrike. Continuous threat detection, response, and hardening across your entire environment.</p>
+                        <ul class="service-features">
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                Endpoint protection
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                Threat intelligence
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                Incident response
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                Compliance monitoring
+                            </li>
+                        </ul>
+                        <a href="#" class="service-link">
+                            Learn more
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12"/>
+                                <polyline points="12 5 19 12 12 19"/>
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="service-card animate-on-scroll">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="11" cy="11" r="8"/>
+                                <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Enterprise Search</h3>
+                        <p class="service-desc">Powerful search capabilities built on Elastic. Connect your data sources and give teams the answers they need, instantly.</p>
+                        <ul class="service-features">
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                Unified search platform
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                Data integration
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                Semantic search
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                Analytics & reporting
+                            </li>
+                        </ul>
+                        <a href="#" class="service-link">
+                            Learn more
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12"/>
+                                <polyline points="12 5 19 12 12 19"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section - Light Background -->
+        <section class="cta-section" id="contact">
+            <div class="container">
+                <div class="cta-content animate-on-scroll">
+                    <h2 class="section-title">Ready to gain clarity?</h2>
+                    <p class="section-subtitle">Let's discuss how Observata can transform your platform operations. No commitments, just insights.</p>
+                    <div class="cta-buttons">
+                        <a href="mailto:hello@observata.com" class="btn btn-primary">
+                            Start with clarity
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12"/>
+                                <polyline points="12 5 19 12 12 19"/>
+                            </svg>
+                        </a>
+                        <a href="#about" class="btn btn-secondary">
+                            Explore our approach
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">
+                        <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="20" cy="20" r="18" stroke="white" stroke-width="2"/>
+                            <circle cx="20" cy="20" r="8" fill="url(#logoGradientFooter)"/>
+                            <circle cx="12" cy="14" r="3" fill="#0598ce"/>
+                            <circle cx="28" cy="14" r="3" fill="#0598ce"/>
+                            <circle cx="20" cy="30" r="3" fill="#0598ce"/>
+                            <line x1="12" y1="14" x2="20" y2="20" stroke="#0598ce" stroke-width="1.5"/>
+                            <line x1="28" y1="14" x2="20" y2="20" stroke="#0598ce" stroke-width="1.5"/>
+                            <line x1="20" y1="30" x2="20" y2="20" stroke="#0598ce" stroke-width="1.5"/>
+                            <defs>
+                                <linearGradient id="logoGradientFooter" x1="12" y1="12" x2="28" y2="28">
+                                    <stop stop-color="#0598ce"/>
+                                    <stop offset="1" stop-color="#0ad4b8"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <span>Observata</span>
+                    </a>
+                    <p>Helping enterprises operate complex technology platforms with clarity, reliability, and long-term accountability.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Observability</a></li>
+                        <li><a href="#">Cybersecurity</a></li>
+                        <li><a href="#">Enterprise Search</a></li>
+                        <li><a href="#">Platforms</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Partners</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Case Studies</a></li>
+                        <li><a href="#">Webinars</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Security</a></li>
+                        <li><a href="#">Compliance</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Observata. All rights reserved.</p>
+                <p class="tagline">Dots. Connected.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
